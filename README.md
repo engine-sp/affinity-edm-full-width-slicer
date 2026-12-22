@@ -1,10 +1,10 @@
 # Full-Width Slice Exporter for Affinity (eDM / HTML email)
 
+[繁體中文說明](README-zh-Hant.md)
+
 Slice a full-width design into horizontal bands in Affinity and export the
 images plus a ready-to-use table-based HTML file — built for HTML email
 (eDM) production.
-
-Created in collaboration with muse.ai.
 
 ## Why
 
