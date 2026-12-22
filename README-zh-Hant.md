@@ -5,6 +5,8 @@
 在 Affinity 把全寬版型切成水平分段，匯出圖檔與可直接使用的 table 版
 HTML，為 eDM（HTML 電子報）製作而生。
 
+本工具使用 muse.ai 協同開發。
+
 ## 為什麼需要它
 
 - Affinity 的 Export Persona 切片不會吸附參考線，腳本也讀不到切片與
